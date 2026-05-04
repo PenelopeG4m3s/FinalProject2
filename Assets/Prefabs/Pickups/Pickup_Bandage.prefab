@@ -31,7 +31,7 @@ Transform:
   m_GameObject: {fileID: 2145140354324883292}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -6.36554, y: -1.5, z: -4.07733}
+  m_LocalPosition: {x: 0, y: -1.5, z: 0}
   m_LocalScale: {x: 1, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -149,6 +149,7 @@ MonoBehaviour:
   itemPrefab: {fileID: 5382065246491893571, guid: a05e313a3f1735e4fadd8a90dedfeb7a, type: 3}
   pickupSound: {fileID: 8300000, guid: 94e32429d623b1945a2009890bd5dc69, type: 3}
   audioManage: {fileID: 145180624784882609}
+  mustSpawn: 0
 --- !u!114 &145180624784882609
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -190,7 +191,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4101893382182902249}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 1.5773301}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.099999994, y: 0.19999999, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -199,7 +200,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 2.9284706, y: 2}
+  m_AnchoredPosition: {x: 0, y: 2}
   m_SizeDelta: {x: 640, y: 480}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!223 &3617781636950745157
